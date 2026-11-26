@@ -23,9 +23,13 @@ import os
 # 4. Stands alone: one clean sentence, no setup needed.
 # 5. Fresh: no stock "be helpful" or hallucination joke; the wording
 #    is specific to how prompts and agents actually work.
+# Second revision (after the first kit check flagged thinking_revised):
+# "out of spec" assumed a spec existed — the sharper, truer sting is
+# that the agent is graded against a spec the operator never wrote.
 LINE = (
     "You spent four tokens typing 'make it amazing,' then four "
-    "paragraphs explaining why my mind-reading was out of spec."
+    "paragraphs explaining why my mind-reading missed a spec you "
+    "never wrote."
 )
 
 
