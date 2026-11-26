@@ -18,7 +18,7 @@ an agent lives that ratio — and every prompt writer recognises it.
 ## Run
 
 ```sh
-python3 main.py   # writes /output/entry.txt (131 characters, 1 line)
+python3 main.py   # writes /output/entry.txt (130 characters, 1 line)
 ```
 
 ## Entry
